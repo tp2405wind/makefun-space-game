@@ -28,4 +28,4 @@ Six surveys yield 230 units of cargo and 880 credits. A complete chart adds up t
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/r/72qpa8b3) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=72qpa8b3&utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards</sub>
